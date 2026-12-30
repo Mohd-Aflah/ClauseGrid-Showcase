@@ -81,6 +81,8 @@ Two models are trained in this project: one puts the clauses in order, one decid
 
 ## Documentation
 
+Read the [research paper](https://clausegrid.aflah.xyz/docs/paper): question, method, data, results, failures and references.
+
 The full documentation is on the website: [architecture](https://clausegrid.aflah.xyz/docs/architecture), [data](https://clausegrid.aflah.xyz/docs/data), [search](https://clausegrid.aflah.xyz/docs/search), [training](https://clausegrid.aflah.xyz/docs/training), [evaluation](https://clausegrid.aflah.xyz/docs/evaluation), [answers and checks](https://clausegrid.aflah.xyz/docs/answers), [API](https://clausegrid.aflah.xyz/docs/api), [operations](https://clausegrid.aflah.xyz/docs/operations) and [limits and privacy](https://clausegrid.aflah.xyz/docs/limits).
 
 <div align="center">
