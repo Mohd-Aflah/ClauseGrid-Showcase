@@ -9,6 +9,10 @@
 
 No account needed. Works on desktop and phone, in light and dark.
 
+For compliance and product managers, developers, and students who study how a search system for legal text is built.
+
+This repository is a showcase. The source code is private.
+
 </div>
 
 ---
